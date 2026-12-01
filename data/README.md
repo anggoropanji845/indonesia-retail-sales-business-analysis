@@ -10,7 +10,7 @@ Indonesian Retail Sales & Cost Dataset
 Dataset diperoleh melalui Kaggle.
 
 Tautan sumber:
-https://www.kaggle.com/datasets/lycusbendln/indonesian-retail-sales-and-cost-dataset
+https://www.kaggle.com/datasets/lycusbendln/indonesian-retail-sales-and-cost-dataset (Akses 27 November 2026)
 
 ## 3. Deskripsi Dataset
 
